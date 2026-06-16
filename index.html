@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KPI - Komisi Penyiaran Indonesia</title>
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- feather icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- css -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- navbar mulai -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">
+        <div class="logo-emblem"><img src="kpi.png" alt="" /></div>
+        <div class="logo-text">
+          <span class="logo-title">Komisi Penyiaran Indonesia</span>
+          <span class="logo-sub">Lembaga Negara Independen</span>
+        </div>
+      </a>
+
+      <div class="navbar-nav">
+        <a href="#home">Beranda</a>
+        <a href="https://kpi.go.id/id/tentang-kpi/profil-kpi">Tentang KPI</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#terkini">Berita</a>
+        <a href="#footer">Kontak</a>
+      </div>
+
+      <div class="nav-extra">
+        <a href="#" id="search-btn"><i data-feather="search"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!-- search box -->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="Cari di KPI..." />
+        <label for="search-box">
+          <i data-feather="search"></i>
+        </label>
+      </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- hero section start -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i data-feather="radio"></i>
+          <span>Komisi Penyiaran Indonesia</span>
+        </div>
+        <h1>Wujudkan Penyiaran Indonesia yang Sehat dan Berkualitas</h1>
+        <p>
+          Sampaikan aspirasi, aduan, atau apresiasi Anda terhadap program
+          televisi dan radio di Indonesia secara transparan dan mudah.
+        </p>
+        <div class="hero-actions">
+          <a href="https://saran.kpi.go.id/lapor" class="btn-primary">
+            <i data-feather="file-text"></i>
+            <span>Buat Pengaduan</span>
+          </a>
+          <a href="#terkini" class="btn-secondary">
+            <span>Lihat Berita</span>
+            <i data-feather="arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-placeholder">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/LmZD-TU96q4?si=rikkjMAOqbb9FiBn"
+            title="YouTube video player"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+    <!-- hero section end -->
+
+    <!-- layanan section start -->
+    <section class="layanan" id="layanan">
+      <div class="section-header">
+        <h2>Layanan & Informasi Publik</h2>
+      </div>
+      <div class="layanan-grid">
+        <a href="https://saran.kpi.go.id/lapor" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="message-circle"></i></div>
+          <span>Pengaduan dan apresiasi</span>
+        </a>
+        <a
+          href="https://www.kpi.go.id/index.php/id/edaran-dan-sanksi"
+          class="layanan-card"
+        >
+          <div class="layanan-icon"><i data-feather="bell"></i></div>
+          <span>Edaran & sanksi</span>
+        </a>
+        <a href="https://smiled.kpi.go.id/kpid/" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="radio"></i></div>
+          <span>KPID</span>
+        </a>
+        <a href="#" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="shield"></i></div>
+          <span>Aduan Siber</span>
+        </a>
+        <a href="https://ssj.kpi.go.id/" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="monitor"></i></div>
+          <span>Data Program Lokal</span>
+        </a>
+        <a href="https://ebook.kpi.go.id/a39f0a6c54.html" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="mail"></i></div>
+          <span>Newsletter</span>
+        </a>
+        <a href="https://jdih.kpi.go.id/" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="book-open"></i></div>
+          <span>JDIH</span>
+        </a>
+        <a href="https://ppid.kpi.go.id/" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="info"></i></div>
+          <span>PPID</span>
+        </a>
+        <a href="https://ebook.kpi.go.id/" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="book"></i></div>
+          <span>Buku Penyiaran</span>
+        </a>
+        <a href="https://smiled.kpi.go.id/lembaga/" class="layanan-card">
+          <div class="layanan-icon"><i data-feather="tv"></i></div>
+          <span>Data TV & Radio</span>
+        </a>
+      </div>
+    </section>
+    <!-- layanan section end -->
+
+    <!-- terkini section start -->
+    <section class="terkini" id="terkini">
+      <div class="section-header">
+        <h2>Terkini</h2>
+        <a href="https://kpi.go.id/id/lihat-arsip-terkini" class="lihat-semua"
+          >Lihat Semua <i data-feather="arrow-right"></i
+        ></a>
+      </div>
+      <div class="terkini-grid">
+        <!-- artikel utama -->
+        <div class="artikel-utama">
+          <a
+            href="https://kpi.go.id/id/umum/38-dalam-negeri/38158-di-era-konvergensi-media-batas-antara-fakta-dan-opini-makin-tipis"
+          >
+            <div class="artikel-img-placeholder">
+              <img
+                src="https://kpi.go.id/images/2026/April/Forum-Bdg-7.jpg"
+                alt=""
+              />
+            </div>
+            <div class="artikel-meta">
+              <span class="artikel-views"
+                ><i data-feather="eye"></i> 67x Dilihat</span
+              >
+              <span class="artikel-date">20 April 2026</span>
+            </div>
+            <h3>
+              Di Era Konvergensi Media, Batas Antara Fakta dan Opini Makin Tipis
+            </h3>
+            <p>
+              Konvergensi media menyebabkan akses informasi dapat diterima
+              publik dengan sangat cepat. Namun demikian, kemudahan ini bukan
+              tanpa dampak. Peredaran hoaks, algoritma media sosial yang bias
+              hingga banjir informasi yang membuat kita menjadi kesulitan.
+            </p>
+            <a
+              href="https://kpi.go.id/id/umum/38-dalam-negeri/38158-di-era-konvergensi-media-batas-antara-fakta-dan-opini-makin-tipis"
+              class="read-more"
+              >Baca Selengkapnya <i data-feather="arrow-right"></i
+            ></a>
+          </a>
+        </div>
+
+        <!-- artikel pendukung -->
+        <div class="artikel-pendukung">
+          <a
+            href="https://kpi.go.id/id/umum/38-dalam-negeri/38156-ubaidillah-dianugerahi-tokoh-penjaga-etika-penyiaran-publik-dalam-kwp-awards-2026"
+          >
+            <div class="artikel-card">
+              <div class="artikel-card-img">
+                <img
+                  src="https://kpi.go.id/images/2026/April/KWP-2.jpeg"
+                  alt=""
+                />
+              </div>
+              <div class="artikel-card-body">
+                <span class="artikel-views"
+                  ><i data-feather="eye"></i> 67x Dilihat</span
+                >
+                <h4>
+                  Ubaidillah Dianugerahi Tokoh Penjaga Etika Penyiaran Publik
+                  dalam KWP Awards 2026
+                </h4>
+                <span class="artikel-date">17 April 2026</span>
+              </div>
+            </div>
+          </a>
+          <a
+            href="https://kpi.go.id/id/umum/38-dalam-negeri/38154-redam-dampak-negatif-konvergensi-lewat-literasi-media"
+          >
+            <div class="artikel-card">
+              <div class="artikel-card-img">
+                <img
+                  src="https://kpi.go.id/images/2026/April/Forum-Bdg-5.jpg"
+                  alt=""
+                />
+              </div>
+
+              <div class="artikel-card-body">
+                <span class="artikel-views"
+                  ><i data-feather="eye"></i> 67x Dilihat</span
+                >
+                <h4>Redam Dampak Negatif Konvergensi Lewat Literasi Media</h4>
+                <span class="artikel-date">16 April 2026</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- artikel row kecil -->
+      <div class="artikel-row">
+        <a
+          href="https://kpi.go.id/id/umum/38-dalam-negeri/38151-terima-kunjungan-akademik-uin-salatiga-kpi-bahas-tantangan-penyiaran-di-era-digital"
+        >
+          <div class="artikel-mini">
+            <div class="artikel-mini-img">
+              <img
+                src="https://kpi.go.id/images/2026/April/Kunjungan-UIN-Salatiga-1.jpg"
+                alt=""
+              />
+            </div>
+            <div class="artikel-mini-body">
+              <span class="artikel-views"
+                ><i data-feather="eye"></i> 67x Dilihat</span
+              >
+              <h4>
+                Terima Kunjungan Akademik UIN Salatiga, KPI Bahas Tantangan
+                Penyiaran di Era Digital
+              </h4>
+              <span class="artikel-date">15 April 2025</span>
+            </div>
+          </div>
+        </a>
+        <a
+          href="https://kpi.go.id/id/umum/38-dalam-negeri/38151-terima-kunjungan-akademik-uin-salatiga-kpi-bahas-tantangan-penyiaran-di-era-digital"
+        >
+          <div class="artikel-mini">
+            <div class="artikel-mini-img">
+              <img
+                src="https://kpi.go.id/images/2026/April/Kunjungan-UIN-Salatiga-1.jpg"
+                alt=""
+              />
+            </div>
+            <div class="artikel-mini-body">
+              <span class="artikel-views"
+                ><i data-feather="eye"></i> 67x Dilihat</span
+              >
+              <h4>
+                Terima Kunjungan Akademik UIN Salatiga, KPI Bahas Tantangan
+                Penyiaran di Era Digital
+              </h4>
+              <span class="artikel-date">15 April 2025</span>
+            </div>
+          </div>
+        </a>
+        <a
+          href="https://kpi.go.id/id/umum/38-dalam-negeri/38151-terima-kunjungan-akademik-uin-salatiga-kpi-bahas-tantangan-penyiaran-di-era-digital"
+        >
+          <div class="artikel-mini">
+            <div class="artikel-mini-img">
+              <img
+                src="https://kpi.go.id/images/2026/April/Kunjungan-UIN-Salatiga-1.jpg"
+                alt=""
+              />
+            </div>
+            <div class="artikel-mini-body">
+              <span class="artikel-views"
+                ><i data-feather="eye"></i> 67x Dilihat</span
+              >
+              <h4>
+                Terima Kunjungan Akademik UIN Salatiga, KPI Bahas Tantangan
+                Penyiaran di Era Digital
+              </h4>
+              <span class="artikel-date">15 April 2025</span>
+            </div>
+          </div>
+        </a>
+        <a
+          href="https://kpi.go.id/id/umum/38-dalam-negeri/38151-terima-kunjungan-akademik-uin-salatiga-kpi-bahas-tantangan-penyiaran-di-era-digital"
+        >
+          <div class="artikel-mini">
+            <div class="artikel-mini-img">
+              <img
+                src="https://kpi.go.id/images/2026/April/Kunjungan-UIN-Salatiga-1.jpg"
+                alt=""
+              />
+            </div>
+            <div class="artikel-mini-body">
+              <span class="artikel-views"
+                ><i data-feather="eye"></i> 67x Dilihat</span
+              >
+              <h4>
+                Terima Kunjungan Akademik UIN Salatiga, KPI Bahas Tantangan
+                Penyiaran di Era Digital
+              </h4>
+              <span class="artikel-date">15 April 2025</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+    <!-- terkini section end -->
+
+    <!-- multimedia section start -->
+    <section class="multimedia" id="multimedia">
+      <div class="section-header">
+        <h2>Multimedia & Edukasi</h2>
+        <a href="#" class="lihat-semua"
+          >Lihat Semua <i data-feather="arrow-right"></i
+        ></a>
+      </div>
+      <div class="multimedia-grid">
+        <div class="multimedia-main">
+          <div class="multimedia-placeholder">
+            <i data-feather="play-circle"></i>
+          </div>
+        </div>
+        <div class="multimedia-side">
+          <div class="multimedia-item">
+            <div class="multimedia-placeholder small"></div>
+            <div class="multimedia-info">
+              <h4>
+                Ubaidillah Dianugerahi Tokoh Penjaga Etika Penyiaran Publik
+                dalam KWP Awards 2026
+              </h4>
+              <span>17 April 2025</span>
+            </div>
+          </div>
+          <div class="multimedia-item">
+            <div class="multimedia-placeholder small"></div>
+            <div class="multimedia-info">
+              <h4>Redam Dampak Negatif Konvergensi Lewat Literasi Media</h4>
+              <span>16 April 2025</span>
+            </div>
+          </div>
+        </div>
+        <!-- anugerah kpi -->
+        <div class="anugerah">
+          <h3>Anugerah KPI 2025</h3>
+        </div>
+      </div>
+    </section>
+    <!-- multimedia section end -->
+
+    <!-- kajian section start -->
+    <section class="kajian" id="kajian">
+      <div class="section-header">
+        <h2>Kajian & Publikasi</h2>
+        <a href="#" class="lihat-semua"
+          >Lihat Semua <i data-feather="arrow-right"></i
+        ></a>
+      </div>
+      <div class="kajian-grid">
+        <div class="kajian-card">
+          <div class="kajian-img"></div>
+          <div class="kajian-body">
+            <h4>
+              Talkshow dan Wacana Publik: Antara Idealisme Demokrasi dan
+              Realitas Media Indonesia
+            </h4>
+            <span>07 April 2026</span>
+          </div>
+        </div>
+        <div class="kajian-card">
+          <div class="kajian-img"></div>
+          <div class="kajian-body">
+            <h4>
+              Talkshow dan Wacana Publik: Antara Idealisme Demokrasi dan
+              Realitas Media Indonesia
+            </h4>
+            <span>07 April 2026</span>
+          </div>
+        </div>
+        <div class="kajian-card">
+          <div class="kajian-img"></div>
+          <div class="kajian-body">
+            <h4>
+              Talkshow dan Wacana Publik: Antara Idealisme Demokrasi dan
+              Realitas Media Indonesia
+            </h4>
+            <span>07 April 2026</span>
+          </div>
+        </div>
+        <div class="kajian-card">
+          <div class="kajian-img"></div>
+          <div class="kajian-body">
+            <h4>
+              Talkshow dan Wacana Publik: Antara Idealisme Demokrasi dan
+              Realitas Media Indonesia
+            </h4>
+            <span>07 April 2026</span>
+          </div>
+        </div>
+        <div class="kajian-card">
+          <div class="kajian-img"></div>
+          <div class="kajian-body">
+            <h4>
+              Talkshow dan Wacana Publik: Antara Idealisme Demokrasi dan
+              Realitas Media Indonesia
+            </h4>
+            <span>07 April 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- kajian section end -->
+
+    <!-- footer start -->
+    <footer id="footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <div class="logo-emblem white"><img src="kpi.png" alt="" /></div>
+            <div class="logo-text">
+              <span class="logo-title">Komisi Penyiaran</span>
+              <span class="logo-sub">Indonesia</span>
+            </div>
+          </div>
+          <p class="footer-desc">
+            Komisi Penyiaran Indonesia Pusat<br />
+            Gedung Komisi Penyiaran Indonesia<br />
+            Jl.H. H. Djuanda No.36,<br />
+            Jakarta 10120 Indonesia
+          </p>
+          <p class="footer-phone">
+            <i data-feather="phone"></i>
+            021-23346444
+          </p>
+          <div class="footer-social">
+            <a href="#"><i data-feather="facebook"></i></a>
+            <a href="#"><i data-feather="twitter"></i></a>
+            <a href="#"><i data-feather="instagram"></i></a>
+            <a href="#"><i data-feather="youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-col">
+            <h4>Tentang KPI</h4>
+            <a href="#">Profil KPI</a>
+            <a href="#">Visi Misi</a>
+            <a href="#">Dasar Pembentukan</a>
+            <a href="#">Struktur Sekretariat</a>
+          </div>
+          <div class="footer-col">
+            <h4>Struktur Penyiaran</h4>
+            <a href="#">Proses Perizinan</a>
+            <a href="#">Pengawasan Penyiaran</a>
+          </div>
+          <div class="footer-col">
+            <h4>Regulasi</h4>
+            <a href="#">Undang-Undang</a>
+            <a href="#">Peraturan KPI</a>
+            <a href="#">MoU</a>
+          </div>
+          <div class="footer-col">
+            <h4>Ikuti Kami</h4>
+            <div class="footer-social-links">
+              <a href="#"><i data-feather="facebook"></i> Facebook</a>
+              <a href="#"><i data-feather="twitter"></i> Twitter / X</a>
+              <a href="#"><i data-feather="instagram"></i> Instagram</a>
+              <a href="#"><i data-feather="youtube"></i> YouTube</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          Hak Cipta &copy;2026 Komisi Penyiaran Indonesia. Semua Hak Dilindungi.
+        </p>
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- feather icons init -->
+    <script>
+      feather.replace();
+    </script>
+    <!-- javascript -->
+    <script src="script.js"></script>
+  </body>
+</html>
